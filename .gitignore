@@ -1,0 +1,33 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Database and backups
+*.db
+*.sqlite
+*.sqlite3
+backups/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Next.js
+node_modules/
+.next/
+out/
+
+# Logs
+*.log
+# VS Code local settings
+.vscode/
+
+# Local backup Python files
+backend/*backup*.py
+backend/*_backup*.py
+
+# Frontend backup files
+frontend/src/app/*backup*.tsx
+frontend/src/app/*_backup*.tsx
